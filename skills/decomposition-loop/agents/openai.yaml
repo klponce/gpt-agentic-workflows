@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decomposition Loop"
+  short_description: "Refactor large modules into feature-owned code"
+  default_prompt: "Use $decomposition-loop to decompose an encumbered codebase module by feature without regressions."
